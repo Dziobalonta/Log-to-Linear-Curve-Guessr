@@ -46,7 +46,7 @@ fps 25
 | Camera | Bracket | Check | Median error |
 |---|---|---|---|
 | Blackmagic Pocket 6K G2, Film Gen 5 | 11 shots, 1/25–1/2000 | vs DaVinci Resolve linear EXR | ≈ 0.03 stops |
-| DJI Osmo Action 4, log profile | 19 shots, 1/25–1/1600 | self-consistency (shots 1 stop apart must differ ×2) | ≈ 0.007 stops |
+| DJI Osmo Action 4, log profile | 19 shots, 1/25–1/1600 | self-consistency on the same shots used for fitting | ≈ 0.007 stops |
 
 Limits: the curve is only measured between sensor noise (dark end) and sensor clip (Blackmagic: log 0.718 = level 183). Outside that range it is extrapolated. The brightness scale is relative (Debevec cannot know absolute exposure).
 
